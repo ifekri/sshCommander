@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Node >= 20" src="https://img.shields.io/badge/node-%3E%3D20-339933?logo=node.js&logoColor=white" />
+  <img alt="Node >= 20" src="https://img.shields.io/badge/node-%3E%3D20-339933" />
   <img alt="MCP & SEP-1865 App" src="https://img.shields.io/badge/MCP-App%20%2B%20Server-4F8CFF" />
   <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-blue" />
 </p>
@@ -107,8 +107,6 @@ Antigravity automatically discovers plugins placed in `~/.gemini/config/plugins/
 3. Select an existing SSH private key discovered from `~/.ssh` (or provide a custom path).
 4. Click **Test Connection** to run the 5-stage diagnostic check and view the remote system telemetry.
 5. Click **Save Server**. From that point on, ask any model in any chat to inspect logs, deploy updates, edit configs, or troubleshoot your server.
-
-
 
 ## Development & Testing
 
