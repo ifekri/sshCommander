@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Node >= 20" src="https://img.shields.io/badge/node-%3E%3D20-339933" />
+  <img alt="Node >= 20" src="https://img.shields.io/badge/node-%3E%3D20-339933?logo=node.js&logoColor=white" />
   <img alt="MCP & SEP-1865 App" src="https://img.shields.io/badge/MCP-App%20%2B%20Server-4F8CFF" />
   <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-blue" />
 </p>
