@@ -1,0 +1,12 @@
+{
+  "name": "ssh-commander",
+  "displayName": "SSH Commander",
+  "version": "1.0.0",
+  "description": "Secure SSH server connection manager with interactive IP/port/key setup, local SSH key discovery, live 5-stage connection testing, full remote shell & SFTP tools, and strict always-on server security and zero-leftover-files rules.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open SSH Commander to add and test my server connection",
+    "Check the health, uptime, resources, and services of my connected SSH server",
+    "Inspect and clean any leftover temporary files on my SSH server"
+  ]
+}

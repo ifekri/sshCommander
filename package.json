@@ -1,0 +1,36 @@
+{
+  "name": "ssh-commander-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Secure SSH server connection manager, interactive MCP App UI, and full SFTP/shell MCP server plugin for Antigravity.",
+  "keywords": [
+    "antigravity",
+    "plugin",
+    "mcp",
+    "mcp-app",
+    "ssh",
+    "sftp",
+    "devops",
+    "security"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build-ui.mjs",
+    "build:ui": "node scripts/build-ui.mjs",
+    "start": "node server/index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "ssh2": "^1.16.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.1",
+    "esbuild": "^0.25.0"
+  }
+}

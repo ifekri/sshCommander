@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Local runtime secrets & user data (never commit!)
+.master.key
+profiles.json
+audit.json
+*.pem
+*.ppk
+id_rsa
+id_ed25519
+id_ecdsa
+.env
+.env.*
+
+# Logs & temp files
+*.log
+npm-debug.log*
+coverage/
+.tmp/
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
